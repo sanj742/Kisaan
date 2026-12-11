@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kisaan-mitra
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
