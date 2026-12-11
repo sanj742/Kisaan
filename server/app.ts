@@ -186,6 +186,9 @@ const handleError: ErrorRequestHandler = (error, _req, res, next) => {
       "Request failed",
       requestId,
       error instanceof Error ? error.name : "UnknownError",
+      error?.code,
+error?.meta?.driverAdapterError?.cause?.kind,
+error?.meta?.driverAdapterError?.cause?.originalCode,
     );
   res.status(clientError?.status ?? 500).json({
     error: {
