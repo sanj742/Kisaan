@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background: #111a16;
+  color: #edf3ed;
+}
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .bg-white\/90 {
+  background-color: #1b2921;
+}
+[data-theme="dark"] .bg-gray-50,
+[data-theme="dark"] .bg-gray-100 {
+  background-color: #111b16;
+}
+[data-theme="dark"] .bg-primary-50,
+[data-theme="dark"] .bg-primary-100 {
+  background-color: #233e30;
+}
+[data-theme="dark"] :is(.text-gray-900, .text-gray-800, .text-gray-700) {
+  color: #eef4ed;
+}
+[data-theme="dark"] :is(.text-gray-600, .text-gray-500, .text-gray-400) {
+  color: #bfcec3;
+}
+[data-theme="dark"]
+  :is(.text-primary-600, .text-primary-700, .text-primary-800) {
+  color: #83dc9b;
+}
+[data-theme="dark"]
+  :is(.border-gray-200, .border-gray-300, .border-primary-100, .border) {
+  border-color: #475c4e;
+}
+[data-theme="dark"] :is(input, select, textarea) {
+  background-color: #15221a;
+  color: #eef4ed;
+}
+[data-theme="dark"] :is(.hover\:bg-gray-50, .hover\:bg-primary-50):hover {
+  background-color: #314539;
+}
+[data-theme="dark"]
+  :is(
+    .bg-yellow-50,
+    .bg-blue-50,
+    .bg-green-50,
+    .bg-success-50,
+    .bg-warning-50,
+    .bg-error-50
+  ) {
+  background-color: #29372e;
+}
+[data-theme="dark"]
+  :is(
+    .text-yellow-900,
+    .text-yellow-800,
+    .text-yellow-700,
+    .text-green-900,
+    .text-green-700,
+    .text-blue-900,
+    .text-blue-800,
+    .text-blue-700
+  ) {
+  color: #d2e6d7;
+}
+:focus-visible {
+  outline: 2px solid #dc9515;
+  outline-offset: 3px;
+}
