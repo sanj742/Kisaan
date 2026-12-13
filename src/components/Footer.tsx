@@ -145,7 +145,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-8 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm">
-              {t("© 2024 Kisaan Mitra. All rights reserved.")}
+              {t("© 2027 Kisaan Mitra. All rights reserved.")}
             </p>
             <p className="text-gray-400 text-sm">
               {t("Made with ❤️ for Indian Farmers")}
