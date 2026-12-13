@@ -126,12 +126,12 @@ const Footer = () => {
               <div className="flex items-center space-x-2">
                 <Phone className="w-4 h-4 text-primary-400" />
                 <Link className="text-gray-300 text-sm" to="/orders">
-                  {t("Order messages")}
+                  {t("Order messages - 7352239445")}
                 </Link>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="w-4 h-4 text-primary-400" />
-                <Link to="/help/guide" className="text-gray-300 text-sm">
+                <Link to="sanjcgc123@gmail.com" className="text-gray-300 text-sm">
                   {t("Marketplace help center")}
                 </Link>
               </div>
